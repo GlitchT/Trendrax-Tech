@@ -1,0 +1,27 @@
+TrendraxTech AI/ML Internship — Week 4: End-to-End Model
+
+Project: House Price Prediction
+Dataset: Kaggle House Prices train.csv
+Dataset rows: 1460
+Original columns: 81
+Input features used: 79 (Id and SalePrice excluded)
+Train/test split: 80% / 20%
+Random state: 42
+Training rows: 1168
+Testing rows: 292
+
+Model: RandomForestRegressor
+Number of trees: 300
+Random state: 42
+
+Mean Absolute Error (MAE): 17,350.76
+Root Mean Squared Error (RMSE): 28,376.65
+R-squared (R2): 0.8950
+
+Feature importance:
+Computed using Random Forest impurity-based feature_importances_ after preprocessing.
+See feature_importance.csv and feature_importance.png.
+
+Saved model: house_price_model.pkl.gz (gzip-compressed pickle)
+The pickle contains the complete preprocessing + model pipeline.
+The saved artifact was reloaded and used to generate sample predictions successfully.
