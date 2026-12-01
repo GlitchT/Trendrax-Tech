@@ -1,0 +1,19 @@
+TrendraxTech AI/ML Internship — Week 2: Linear Regression
+
+Dataset: Kaggle House Prices (train.csv)
+Rows: 1460
+Features used: 79 (Id excluded)
+Train/test split: 80% / 20%
+Random state: 42
+Training rows: 1168
+Testing rows: 292
+
+Mean Absolute Error (MAE): 20,470.60
+R-squared (R2): 0.8723
+
+Preprocessing:
+- Numerical missing values: median imputation
+- Categorical missing values: most-frequent imputation
+- Categorical encoding: one-hot encoding
+
+Model: scikit-learn LinearRegression
