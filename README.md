@@ -1,61 +1,42 @@
-# AI / Machine Learning Internship — Week 1: Data Cleaning
+# TrendraxTech AI/ML Internship — Week 2: Linear Regression
 
-**Organization:** TrendraxTech  
-**Task:** Clean the Titanic dataset using Python and pandas.
+## Assignment
+Predict house prices using Linear Regression.
 
-## Objective
-Prepare the Titanic CSV dataset for analysis by handling missing values, encoding the `Sex` and `Embarked` columns, and generating descriptive statistics.
+### Requirements completed
+- 80/20 train-test split
+- MAE and R2 evaluation
+- Actual vs predicted plot
 
-## Work completed
-1. Loaded the CSV dataset with `pandas.read_csv()`.
-2. Inspected missing values with `df.isnull().sum()`.
-3. Filled missing numerical values using each column's median.
-4. Filled missing categorical values using each column's mode.
-5. Encoded `Sex` as `male = 0` and `female = 1`.
-6. One-hot encoded `Embarked` into indicator columns.
-7. Displayed descriptive statistics using `df.describe()`.
-8. Exported the cleaned data to `titanic_cleaned.csv`.
+## Dataset
+Kaggle House Prices `train.csv` — 1,460 rows and 81 original columns.
+Place `train.csv` in the same folder as the notebook/script to rerun.
+
+## Model and preprocessing
+- Model: scikit-learn LinearRegression
+- Numeric missing values: median imputation
+- Categorical missing values: most-frequent imputation
+- Categorical features: one-hot encoding
+- Identifier `Id` excluded from features
+- Test split: 20%, random_state=42
+
+## Evaluation results
+- Training rows: 1168
+- Testing rows: 292
+- MAE: 20,470.60
+- R2: 0.8723
 
 ## Files
-- `week1_data_cleaning.ipynb` — step-by-step Jupyter Notebook.
-- `week1_data_cleaning.py` — standalone Python script.
-- `titanic.csv` — input dataset (add this file before running).
-- `titanic_cleaned.csv` — generated output after running the notebook or script.
+- `week2_linear_regression.ipynb` — notebook
+- `week2_linear_regression.py` — Python script
+- `actual_vs_predicted.png` — generated chart
+- `house_price_predictions.csv` — test predictions
+- `evaluation_results.txt` — evaluation summary
 
-## Requirements
-- Python 3
-- pandas
-- Jupyter Notebook (for the `.ipynb` file)
-
-Install dependencies:
-
+## Install and run
 ```bash
-pip install pandas jupyter
+pip install pandas numpy scikit-learn matplotlib jupyter
+jupyter notebook week2_linear_regression.ipynb
 ```
 
-## How to run
-1. Download the Titanic CSV dataset.
-2. Place it in this folder and rename it to `titanic.csv`.
-3. Open a terminal in this folder.
-4. Run either:
-
-```bash
-jupyter notebook week1_data_cleaning.ipynb
-```
-
-or:
-
-```bash
-python week1_data_cleaning.py
-```
-
-The script creates `titanic_cleaned.csv` in the same folder.
-
-## Notes
-- Median imputation is used for numerical columns.
-- Mode imputation is used for categorical columns.
-- `Embarked` is one-hot encoded, so the original column is replaced by indicator columns.
-- The exact descriptive-statistics output depends on the Titanic CSV version used.
-
-## Author
-Add your name here.
+Keep `train.csv` beside the notebook. The dataset itself is not included in this package; add it locally when running.
